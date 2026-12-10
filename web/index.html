@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Thomas Gym</title>
+</head>
+<body>
+  <h1>Thomas Gym - Miembros</h1>
+
+  <h3>Registrar miembro (POST)</h3>
+  <form action="miembros" method="post">
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>Plan:</label><br>
+    <select name="plan">
+      <option value="Mensual">Mensual</option>
+      <option value="Trimestral">Trimestral</option>
+      <option value="Anual">Anual</option>
+    </select><br><br>
+
+    <button type="submit">Guardar</button>
+  </form>
+
+  <hr>
+
+  <h3>Buscar miembros por plan (GET)</h3>
+  <form action="miembros" method="get">
+    <label>Plan:</label><br>
+    <input type="text" name="plan" placeholder="Ej: Mensual"><br><br>
+    <button type="submit">Buscar</button>
+  </form>
+</body>
+</html>

@@ -7,7 +7,6 @@ import java.util.List;
 
 public class MiembroDAO {
 
-    // CREATE
     public void crearMiembro(Miembro miembro) {
         String sql = "INSERT INTO miembros (nombre, plan) VALUES (?, ?)";
         try (Connection conn = ConexionBD.obtenerConexion();
@@ -21,7 +20,6 @@ public class MiembroDAO {
         }
     }
 
-    // READ
     public List<Miembro> listarMiembros() {
         List<Miembro> lista = new ArrayList<>();
         String sql = "SELECT id, nombre, plan FROM miembros";
@@ -41,7 +39,6 @@ public class MiembroDAO {
         return lista;
     }
 
-    // UPDATE
     public void actualizarPlan(int id, String nuevoPlan) {
         String sql = "UPDATE miembros SET plan = ? WHERE id = ?";
         try (Connection conn = ConexionBD.obtenerConexion();
@@ -55,7 +52,6 @@ public class MiembroDAO {
         }
     }
 
-    // DELETE
     public void eliminarMiembro(int id) {
         String sql = "DELETE FROM miembros WHERE id = ?";
         try (Connection conn = ConexionBD.obtenerConexion();

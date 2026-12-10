@@ -12,8 +12,5 @@ public class Main {
 
         // 3. Actualizar (ajusta el id según el registro creado)
         dao.actualizarPlan(1, "Trimestral");
-
-        // 4. Eliminar (opcional si quieres dejarlo limpio o probar el borrado)
-        // dao.eliminarMiembro(1);
     }
 }
